@@ -33,7 +33,7 @@ import matplotlib.pyplot as plt
 ```
 # Read the Image and convert to grayscale
 
-image=cv2.imread('/content/thala.png')
+image = cv2.imread('bush.jpeg')
 gray_img=cv2.cvtColor(image,cv2.COLOR_BGR2GRAY)
 ```
 ```
